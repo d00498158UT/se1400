@@ -1,0 +1,33 @@
+/*Grid area layout and assignments*/
+body {
+    margin: 0;
+    display: grid;
+    grid-template-areas:
+        '. header header header header header .'
+        '. left main main main right .'
+        '. footer footer footer footer footer .';
+    grid-template-columns: 1fr minmax(0, 160px) repeat(3, minmax(auto, 320px)) minmax(0, 160px) 1fr;
+}
+header { grid-area: header; background-color:rgba(251, 44, 54, 0.3); }
+.left { grid-area: left; background-color:rgba(49, 201, 80, 0.3); }
+main { grid-area: main; background-color:rgba(173, 70, 255, 0.3); }
+.right { grid-area: right; background-color:rgba(49, 201, 80, 0.3)}
+footer { grid-area: footer; background-color:rgba(200, 28, 222, 0.3)}
+
+/*Primary styling*/
+nav, .tabs{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+}
+nav { justify-content: space-between; }
+.tabs { justify-content: space-evenly; }
+.navitem { width: 100px; }
+main {
+    height: 1920px;
+    width: minmax(200px, 1080px); 
+}
+
+/*Tabbed content on homepage*/
+#search, #rupdated, #radded{ display: none; }
