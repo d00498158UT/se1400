@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<link rel="stylesheet" href="./css/style.css">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+	<header>
+		<nav>
+			<a href="./index.html">
+				<img id="logo" src="./png/OS-Finder-sample-logo.png" alt="OS Finder" />
+			</a>
+			<a href="./popu.html" class="navbtn">Popular</a>
+			<a href="./news.html" class="navbtn">News</a>
+			<a href="./subm.html" class="navbtn">Submit</a>
+			<a href="./reso.html" class="navbtn">Resources</a>
+			<a href="#">
+				<img id="userbtn" src="./svg/account-circle.svg" alt="User" />
+			</a>
+		</nav>
+	</header>
+	<aside class="left"></aside>
+	<main>
+		<nav id="tabs">
+			<label id="searcht">
+				<input type="radio" name="tabs" checked />
+				Search
+			</label>
+			<label id="rupdatedt">
+				<input type="radio" name="tabs" />
+				Recently Updated
+			</label>
+			<label id="raddedt">
+				<input type="radio" name="tabs" />
+				Recently Added
+			</label>
+		</nav>
+		<div class="tabpage" id="search">
+			<span id="tabhead">
+				<input id="stext" type="text" placeholder="Search..." />
+				<input id="sbtn" type="image" src="./svg/magnify.svg" />
+			</span>
+			<div id="results">
+				<!--A page that can return results from a
+					database is far out of scope of
+					this project. Below are some samples
+					of what results would populate if
+					the search bar was actually functional
+					-->
+				<div class="resultcard">
+					<img src="./svg/diamond.svg" alt="result logo" />Lorem ipsum dolor sit amet, consectetur adipiscing
+					elit. Suspendisse euismod vitae mi vel fringilla. Donec tincidunt, ante mollis venenatis aliquam,
+					lorem eros fermentum tortor, vitae maximus nisi tortor sed elit. Vestibulum ante ipsum primis in
+					faucibus orci luctus et ultrices posuere cubilia curae; Nullam vestibulum pharetra mauris, a
+					interdum ligula. Aenean at tempus neque, id tristique odio. Aenean convallis tellus quis enim
+					vehicula, sollicitudin interdum massa aliquet. Suspendisse pulvinar, erat ut suscipit ornare, ipsum
+					nisl dapibus lacus, in fringilla ligula sem non ex. Nulla arcu est, mattis gravida justo in,
+					elementum commodo urna.
+				</div>
+				<div class="resultcard">
+					<img src="./svg/diamond.svg" alt="result logo" />Lorem ipsum dolor sit amet, consectetur adipiscing
+					elit. Suspendisse euismod vitae mi vel fringilla. Donec tincidunt, ante mollis venenatis aliquam,
+					lorem eros fermentum tortor, vitae maximus nisi tortor sed elit. Vestibulum ante ipsum primis in
+					faucibus orci luctus et ultrices posuere cubilia curae; Nullam vestibulum pharetra mauris, a
+					interdum ligula. Aenean at tempus neque, id tristique odio. Aenean convallis tellus quis enim
+					vehicula, sollicitudin interdum massa aliquet. Suspendisse pulvinar, erat ut suscipit ornare, ipsum
+					nisl dapibus lacus, in fringilla ligula sem non ex. Nulla arcu est, mattis gravida justo in,
+					elementum commodo urna.
+				</div>
+				<div class="resultcard">
+					<img src="./svg/diamond.svg" alt="result logo" />Lorem ipsum dolor sit amet, consectetur adipiscing
+					elit. Suspendisse euismod vitae mi vel fringilla. Donec tincidunt, ante mollis venenatis aliquam,
+					lorem eros fermentum tortor, vitae maximus nisi tortor sed elit. Vestibulum ante ipsum primis in
+					faucibus orci luctus et ultrices posuere cubilia curae; Nullam vestibulum pharetra mauris, a
+					interdum ligula. Aenean at tempus neque, id tristique odio. Aenean convallis tellus quis enim
+					vehicula, sollicitudin interdum massa aliquet. Suspendisse pulvinar, erat ut suscipit ornare, ipsum
+					nisl dapibus lacus, in fringilla ligula sem non ex. Nulla arcu est, mattis gravida justo in,
+					elementum commodo urna.
+				</div>
+				<div class="resultcard">
+					<img src="./svg/diamond.svg" alt="result logo" />Lorem ipsum dolor sit amet, consectetur adipiscing
+					elit. Suspendisse euismod vitae mi vel fringilla. Donec tincidunt, ante mollis venenatis aliquam,
+					lorem eros fermentum tortor, vitae maximus nisi tortor sed elit. Vestibulum ante ipsum primis in
+					faucibus orci luctus et ultrices posuere cubilia curae; Nullam vestibulum pharetra mauris, a
+					interdum ligula. Aenean at tempus neque, id tristique odio. Aenean convallis tellus quis enim
+					vehicula, sollicitudin interdum massa aliquet. Suspendisse pulvinar, erat ut suscipit ornare, ipsum
+					nisl dapibus lacus, in fringilla ligula sem non ex. Nulla arcu est, mattis gravida justo in,
+					elementum commodo urna.
+				</div>
+				<div class="resultcard">
+					<img src="./svg/diamond.svg" alt="result logo" />Lorem ipsum dolor sit amet, consectetur adipiscing
+					elit. Suspendisse euismod vitae mi vel fringilla. Donec tincidunt, ante mollis venenatis aliquam,
+					lorem eros fermentum tortor, vitae maximus nisi tortor sed elit. Vestibulum ante ipsum primis in
+					faucibus orci luctus et ultrices posuere cubilia curae; Nullam vestibulum pharetra mauris, a
+					interdum ligula. Aenean at tempus neque, id tristique odio. Aenean convallis tellus quis enim
+					vehicula, sollicitudin interdum massa aliquet. Suspendisse pulvinar, erat ut suscipit ornare, ipsum
+					nisl dapibus lacus, in fringilla ligula sem non ex. Nulla arcu est, mattis gravida justo in,
+					elementum commodo urna.
+				</div>
+			</div>
+		</div>
+		<div class="tabpage" id="rupdated">
+			<span id="tabhead">
+				<h2>Recently Updated</h2>
+			</span>
+			<div id="results">
+				<!--A page that can return results from a
+					database is far out of scope of
+					this project. Below are some samples
+					of what results would populate if
+					the search bar was actually functional
+					-->
+				<div class="resultcard">
+					<img src="./svg/diamond.svg" alt="result logo" />Lorem ipsum dolor sit amet, consectetur adipiscing
+					elit. Suspendisse euismod vitae mi vel fringilla. Donec tincidunt, ante mollis venenatis aliquam,
+					lorem eros fermentum tortor, vitae maximus nisi tortor sed elit. Vestibulum ante ipsum primis in
+					faucibus orci luctus et ultrices posuere cubilia curae; Nullam vestibulum pharetra mauris, a
+					interdum ligula. Aenean at tempus neque, id tristique odio. Aenean convallis tellus quis enim
+					vehicula, sollicitudin interdum massa aliquet. Suspendisse pulvinar, erat ut suscipit ornare, ipsum
+					nisl dapibus lacus, in fringilla ligula sem non ex. Nulla arcu est, mattis gravida justo in,
+					elementum commodo urna.
+				</div>
+				<div class="resultcard">
+					<img src="./svg/diamond.svg" alt="result logo" />Lorem ipsum dolor sit amet, consectetur adipiscing
+					elit. Suspendisse euismod vitae mi vel fringilla. Donec tincidunt, ante mollis venenatis aliquam,
+					lorem eros fermentum tortor, vitae maximus nisi tortor sed elit. Vestibulum ante ipsum primis in
+					faucibus orci luctus et ultrices posuere cubilia curae; Nullam vestibulum pharetra mauris, a
+					interdum ligula. Aenean at tempus neque, id tristique odio. Aenean convallis tellus quis enim
+					vehicula, sollicitudin interdum massa aliquet. Suspendisse pulvinar, erat ut suscipit ornare, ipsum
+					nisl dapibus lacus, in fringilla ligula sem non ex. Nulla arcu est, mattis gravida justo in,
+					elementum commodo urna.
+				</div>
+				<div class="resultcard">
+					<img src="./svg/diamond.svg" alt="result logo" />Lorem ipsum dolor sit amet, consectetur adipiscing
+					elit. Suspendisse euismod vitae mi vel fringilla. Donec tincidunt, ante mollis venenatis aliquam,
+					lorem eros fermentum tortor, vitae maximus nisi tortor sed elit. Vestibulum ante ipsum primis in
+					faucibus orci luctus et ultrices posuere cubilia curae; Nullam vestibulum pharetra mauris, a
+					interdum ligula. Aenean at tempus neque, id tristique odio. Aenean convallis tellus quis enim
+					vehicula, sollicitudin interdum massa aliquet. Suspendisse pulvinar, erat ut suscipit ornare, ipsum
+					nisl dapibus lacus, in fringilla ligula sem non ex. Nulla arcu est, mattis gravida justo in,
+					elementum commodo urna.
+				</div>
+				<div class="resultcard">
+					<img src="./svg/diamond.svg" alt="result logo" />Lorem ipsum dolor sit amet, consectetur adipiscing
+					elit. Suspendisse euismod vitae mi vel fringilla. Donec tincidunt, ante mollis venenatis aliquam,
+					lorem eros fermentum tortor, vitae maximus nisi tortor sed elit. Vestibulum ante ipsum primis in
+					faucibus orci luctus et ultrices posuere cubilia curae; Nullam vestibulum pharetra mauris, a
+					interdum ligula. Aenean at tempus neque, id tristique odio. Aenean convallis tellus quis enim
+					vehicula, sollicitudin interdum massa aliquet. Suspendisse pulvinar, erat ut suscipit ornare, ipsum
+					nisl dapibus lacus, in fringilla ligula sem non ex. Nulla arcu est, mattis gravida justo in,
+					elementum commodo urna.
+				</div>
+				<div class="resultcard">
+					<img src="./svg/diamond.svg" alt="result logo" />Lorem ipsum dolor sit amet, consectetur adipiscing
+					elit. Suspendisse euismod vitae mi vel fringilla. Donec tincidunt, ante mollis venenatis aliquam,
+					lorem eros fermentum tortor, vitae maximus nisi tortor sed elit. Vestibulum ante ipsum primis in
+					faucibus orci luctus et ultrices posuere cubilia curae; Nullam vestibulum pharetra mauris, a
+					interdum ligula. Aenean at tempus neque, id tristique odio. Aenean convallis tellus quis enim
+					vehicula, sollicitudin interdum massa aliquet. Suspendisse pulvinar, erat ut suscipit ornare, ipsum
+					nisl dapibus lacus, in fringilla ligula sem non ex. Nulla arcu est, mattis gravida justo in,
+					elementum commodo urna.
+				</div>
+			</div>
+		</div>
+		<div class="tabpage" id="radded">
+			<span id="tabhead">
+				<h2>Recently Added</h2>
+			</span>
+			<div id="results">
+				<!--A page that can return results from a
+					database is far out of scope of
+					this project. Below are some samples
+					of what results would populate if
+					the search bar was actually functional
+					-->
+				<div class="resultcard">
+					<img src="./svg/diamond.svg" alt="result logo" />Lorem ipsum dolor sit amet, consectetur
+					adipiscing elit. Suspendisse euismod vitae mi vel fringilla. Donec tincidunt, ante mollis
+					venenatis aliquam, lorem eros fermentum tortor, vitae maximus nisi tortor sed elit. Vestibulum
+					ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Nullam vestibulum
+					pharetra mauris, a interdum ligula. Aenean at tempus neque, id tristique odio. Aenean convallis
+					tellus quis enim vehicula, sollicitudin interdum massa aliquet. Suspendisse pulvinar, erat ut
+					suscipit ornare, ipsum nisl dapibus lacus, in fringilla ligula sem non ex. Nulla arcu est,
+					mattis gravida justo in, elementum commodo urna.
+				</div>
+				<div class="resultcard">
+					<img src="./svg/diamond.svg" alt="result logo" />Lorem ipsum dolor sit amet, consectetur
+					adipiscing elit. Suspendisse euismod vitae mi vel fringilla. Donec tincidunt, ante mollis
+					venenatis aliquam, lorem eros fermentum tortor, vitae maximus nisi tortor sed elit. Vestibulum
+					ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Nullam vestibulum
+					pharetra mauris, a interdum ligula. Aenean at tempus neque, id tristique odio. Aenean convallis
+					tellus quis enim vehicula, sollicitudin interdum massa aliquet. Suspendisse pulvinar, erat ut
+					suscipit ornare, ipsum nisl dapibus lacus, in fringilla ligula sem non ex. Nulla arcu est,
+					mattis gravida justo in, elementum commodo urna.
+				</div>
+				<div class="resultcard">
+					<img src="./svg/diamond.svg" alt="result logo" />Lorem ipsum dolor sit amet, consectetur
+					adipiscing elit. Suspendisse euismod vitae mi vel fringilla. Donec tincidunt, ante mollis
+					venenatis aliquam, lorem eros fermentum tortor, vitae maximus nisi tortor sed elit. Vestibulum
+					ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Nullam vestibulum
+					pharetra mauris, a interdum ligula. Aenean at tempus neque, id tristique odio. Aenean convallis
+					tellus quis enim vehicula, sollicitudin interdum massa aliquet. Suspendisse pulvinar, erat ut
+					suscipit ornare, ipsum nisl dapibus lacus, in fringilla ligula sem non ex. Nulla arcu est,
+					mattis gravida justo in, elementum commodo urna.
+				</div>
+				<div class="resultcard">
+					<img src="./svg/diamond.svg" alt="result logo" />Lorem ipsum dolor sit amet, consectetur
+					adipiscing elit. Suspendisse euismod vitae mi vel fringilla. Donec tincidunt, ante mollis
+					venenatis aliquam, lorem eros fermentum tortor, vitae maximus nisi tortor sed elit. Vestibulum
+					ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Nullam vestibulum
+					pharetra mauris, a interdum ligula. Aenean at tempus neque, id tristique odio. Aenean convallis
+					tellus quis enim vehicula, sollicitudin interdum massa aliquet. Suspendisse pulvinar, erat ut
+					suscipit ornare, ipsum nisl dapibus lacus, in fringilla ligula sem non ex. Nulla arcu est,
+					mattis gravida justo in, elementum commodo urna.
+				</div>
+				<div class="resultcard">
+					<img src="./svg/diamond.svg" alt="result logo" />Lorem ipsum dolor sit amet, consectetur
+					adipiscing elit. Suspendisse euismod vitae mi vel fringilla. Donec tincidunt, ante mollis
+					venenatis aliquam, lorem eros fermentum tortor, vitae maximus nisi tortor sed elit. Vestibulum
+					ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Nullam vestibulum
+					pharetra mauris, a interdum ligula. Aenean at tempus neque, id tristique odio. Aenean convallis
+					tellus quis enim vehicula, sollicitudin interdum massa aliquet. Suspendisse pulvinar, erat ut
+					suscipit ornare, ipsum nisl dapibus lacus, in fringilla ligula sem non ex. Nulla arcu est,
+					mattis gravida justo in, elementum commodo urna.
+				</div>
+			</div>
+		</div>
+	</main>
+	<aside class="right"></aside>
+	<footer>
+		site map, site info, contact info
+	</footer>
+</body>
+<script src="./js/main.js"></script>
+
+</html>
