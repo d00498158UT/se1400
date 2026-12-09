@@ -1,0 +1,282 @@
+/*Catppuccin color scheme*/
+@import url('https://cdn.jsdelivr.net/npm/@catppuccin/palette/css/catppuccin.css');
+
+html {
+    scrollbar-gutter: stable;
+}
+
+/*Grid area layout and assignments*/
+body {
+    margin: 0;
+    display: grid;
+    box-sizing: content-box;
+    grid-template-areas:
+        '. header header header header header .'
+        '. left main main main right .'
+        '. footer footer footer footer footer .';
+    grid-template-columns: 1fr minmax(0, 160px) repeat(3, minmax(auto, 320px)) minmax(0, 160px) 1fr;
+
+    & header {
+        grid-area: header;
+    }
+
+    & .left {
+        grid-area: left;
+    }
+
+    & main {
+        grid-area: main;
+    }
+
+    & .right {
+        grid-area: right;
+    }
+
+    & footer {
+        grid-area: footer;
+    }
+}
+
+/*Primary styling*/
+body {
+    background-color: var(--ctp-latte-base);
+    scrollbar-gutter: stable both-edges;
+}
+
+header {
+    background-color: var(--ctp-latte-mantle);
+    height: 64px;
+}
+
+#hamburger {
+    display: none;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: stretch;
+}
+
+header>nav {
+    justify-content: space-between;
+}
+
+.navbtn {
+    color: var(--ctp-latte-text);
+    padding: 1.5rem;
+    text-decoration: none;
+}
+
+header a:hover:not(:has(#logo)),
+.cpage {
+    color: black;
+    background-color: var(--ctp-latte-rosewater);
+}
+
+.navbtn,
+#logo,
+#userbtn {
+    text-align: center;
+    max-width: 200px;
+    min-width: 100px;
+    max-height: 60px;
+}
+
+main {
+    /*height: 1920px;*/
+    border-collapse: collapse;
+
+    &>nav {
+        justify-content: space-around;
+    }
+}
+
+/*Tabbed content on homepage*/
+#tabs input,
+#search,
+#rupdated,
+#radded {
+    display: none;
+}
+
+#searcht:has(input:checked),
+#rupdatedt:has(input:checked),
+#raddedt:has(input:checked) {
+    border-style: solid solid none solid;
+}
+
+#tabs:has(#searcht > input:checked)~#search,
+#tabs:has(#rupdatedt > input:checked)~#rupdated,
+#tabs:has(#raddedt > input:checked)~#radded {
+    display: inherit;
+}
+
+#tabs>label {
+    padding: 0.5rem;
+    cursor: pointer;
+    width: stretch;
+    border: 1px;
+    border-style: hidden;
+    border-radius: 8px;
+}
+
+#tabs>label:hover {
+    background-color: var(--ctp-latte-rosewater);
+}
+
+.tabpage {
+    text-align: center;
+    border: 1px solid;
+    border-radius: 4px;
+    padding: 1rem;
+}
+
+.tabhead {
+    display: flex;
+    width: 100%;
+    padding: 0.5rem;
+
+    & #stext {
+        padding: 0.5rem;
+        border-radius: 10px;
+        border-style: none;
+        width: stretch;
+    }
+
+    & #sbtn {
+        padding: 0.5rem;
+        height: 2rem;
+    }
+}
+
+#results {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+}
+
+.resultcard {
+    display: inline-flex;
+    position: relative;
+    margin: 1rem;
+    height: 6rem;
+    text-align: left;
+    overflow: hidden;
+    border: 1px solid;
+    border-radius: 4px;
+    background-color: var(--ctp-latte-crust);
+
+    & img {
+        align-self: center;
+        width: 5rem;
+        height: fit-content;
+    }
+
+    & h3 {
+        width: 80px;
+    }
+
+    & p {
+        margin: 0.25rem;
+        padding: 0.25rem;
+    }
+}
+
+.resultcard a {
+    position: absolute;
+    bottom: 1px;
+    right: 1px;
+    font-size: 0.75rem;
+    background-color: var(--ctp-latte-crust);
+}
+
+/*ul { list-style-type: none; }*/
+footer {
+    text-align: center;
+    padding: 1rem;
+    font-size: 10px;
+}
+
+@media screen and (max-width: 992px) {
+    body {
+        grid-template-areas:
+            'header header header header header'
+            'left main main main right'
+            'footer footer footer footer footer';
+        grid-template-columns: minmax(0, auto) repeat(3, minmax(auto, 256px)) minmax(0, auto);
+    }
+
+    header {
+        height: 34px;
+    }
+
+    .navbtn,
+    #logo,
+    #userbtn,
+    #hamburger {
+        max-height: 34px;
+        max-width: 100px;
+        min-width: auto;
+    }
+
+    #userbtn,
+    #hamburger {
+        min-height: 32px;
+    }
+
+    .navbtn {
+        color: var(--ctp-latte-text);
+        padding: 0.5rem;
+        text-decoration: none;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    body {
+        grid-template-areas:
+            'header header'
+            'main main'
+            'left right'
+            'footer footer';
+        grid-template-columns: 50% 50%;
+    }
+
+    .tabpage,
+    .resultcard {
+        margin: 2px;
+        padding: 0.25rem;
+    }
+
+    header>nav {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: nowrap;
+        align-items: stretch;
+        background-color: var(--ctg-latte-mantle);
+    }
+
+    nav>a {
+        width: min-content;
+    }
+
+    .navbtn,
+    #userbtn {
+        display: none;
+        background-color: var(--ctp-latte-mantle);
+        z-index: 1;
+    }
+
+    #hamburger {
+        display: inherit;
+        position: absolute;
+        top: 0;
+        right: 0;
+        cursor: pointer;
+    }
+
+    #hamburger:active {
+        background-color: var(--ctp-latte-rosewater);
+    }
+}
